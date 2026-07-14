@@ -1,0 +1,10 @@
+*
+!.gitignore
+!config.ini
+!requirements.txt
+!samples/
+!samples/message.txt
+!secure_transfer/
+!secure_transfer/*.py
+!secure_transfer/channels/
+!secure_transfer/channels/*.py
